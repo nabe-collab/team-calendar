@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 09:23",
+  "updated": "2026-12-03 09:23",
   "events": [
     {
       "member": "nabe",
@@ -112,6 +112,16 @@
       "eventId": "3i5liun05ob9il3enov977hvhe@google.com"
     },
     {
+      "member": "nabe",
+      "title": " 【渡邉】COVER_mekPark-LP最終テストアップ",
+      "date": "2026-12-03",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "4tit0gheurjra2t5mch1ed2nrl@google.com"
+    },
+    {
       "member": "imai",
       "title": "IPアドレス制限を用いたセキュリティ対策",
       "date": "2026-12-03",
@@ -123,23 +133,13 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミック：ロゴデザイン１",
+      "title": "「Unnamed Memory」特設：デザイン渡す",
       "date": "2026-12-03",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
       "location": "",
-      "eventId": "28dolpqtt3en7la3r3itf1r4t8@google.com"
-    },
-    {
-      "member": "nabe",
-      "title": " 【渡邉】COVER_mekPark-LP最終テストアップ",
-      "date": "2026-12-04",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "4tit0gheurjra2t5mch1ed2nrl@google.com"
+      "eventId": "7b7qsns8qialjq1td0js91j4kp@google.com"
     },
     {
       "member": "kondo",
@@ -150,6 +150,16 @@
       "allDay": true,
       "location": "",
       "eventId": "4B175D20-74CD-4529-9227-3B5E79FB635F"
+    },
+    {
+      "member": "maruyama",
+      "title": "DIANA文庫：ロゴデザイン初稿",
+      "date": "2026-12-04",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "45v41in7p74hskrlo433oqmp5l@google.com"
     },
     {
       "member": "hashimoto",
@@ -272,6 +282,16 @@
       "eventId": "6gki9vj2bepvds6hnefg1e8lq8@google.com"
     },
     {
+      "member": "maruyama",
+      "title": "MARIS文庫：ロゴ社内チェック",
+      "date": "2026-12-11",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "51v1a1kq91a8nhm6cnjqgbi52m@google.com"
+    },
+    {
       "member": "hashimoto",
       "title": "死亡遊戯更新①",
       "date": "2026-12-11",
@@ -280,6 +300,26 @@
       "allDay": true,
       "location": "",
       "eventId": "79t06ql66pnlsuhhp2hfekunr8@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "MARIS文庫：ロゴ初稿デザイン",
+      "date": "2026-12-14",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "28sdf2n1ve5cltra4skpj99l75@google.com"
+    },
+    {
+      "member": "kondo",
+      "title": "【近藤】人間ドック",
+      "date": "2026-12-15",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "A88068BE-2F67-4F7D-9E79-B5250734D83E"
     },
     {
       "member": "maruyama",
@@ -380,6 +420,16 @@
       "allDay": true,
       "location": "",
       "eventId": "2qccchgt6e34fg8oeouvf4327q@google.com"
+    },
+    {
+      "member": "nabe",
+      "title": "【渡邉】午後半休7/18（前期繰越3日＋15日）",
+      "date": "2026-12-25",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "7c39ssnm7a5kl4l9pk0q304dlv@google.com"
     },
     {
       "member": "nabe",
