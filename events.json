@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 09:23",
+  "updated": "2026-12-04 09:23",
   "events": [
     {
       "member": "nabe",
@@ -140,6 +140,16 @@
       "allDay": true,
       "location": "",
       "eventId": "7b7qsns8qialjq1td0js91j4kp@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "次ラノ更新18:00",
+      "date": "2026-12-03",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "4ng6t20qircft77s4m6f99rrkq@google.com"
     },
     {
       "member": "kondo",
@@ -340,6 +350,16 @@
       "allDay": true,
       "location": "",
       "eventId": "5skm3usns56buir3atooug17gt@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "ラノベ展：ティザー公開",
+      "date": "2026-12-17",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "CCBAF857-D2DE-4DA7-AFF9-42A5974AC2A9"
     },
     {
       "member": "imai",
