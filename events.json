@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 09:23",
+  "updated": "2026-12-05 09:23",
   "events": [
     {
       "member": "nabe",
@@ -202,6 +202,16 @@
       "eventId": "2uom3dbsrcevk1i96m5t6gt1ug@google.com"
     },
     {
+      "member": "nabe",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
+    },
+    {
       "member": "imai",
       "title": "ME:ページテストアップ",
       "date": "2026-12-07",
@@ -210,6 +220,66 @@
       "allDay": true,
       "location": "",
       "eventId": "AC4AF1BD-F37A-4C62-B946-A4C3180C5C68"
+    },
+    {
+      "member": "imai",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
+    },
+    {
+      "member": "moriya",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
+    },
+    {
+      "member": "kondo",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
+    },
+    {
+      "member": "inamine",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-07",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "31do5fgqddg19enhujqqralfo5@google.com"
     },
     {
       "member": "nabe",
