@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 09:23",
+  "updated": "2026-12-08 09:23",
   "events": [
     {
       "member": "nabe",
@@ -253,6 +253,16 @@
     },
     {
       "member": "maruyama",
+      "title": " 「Unnamed Memory」初回テストアップ",
+      "date": "2026-12-07",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "06qdv4ejkulqh1ksc98ledjl7s@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": " 定例打ち合わせ",
       "date": "2026-12-07",
       "startTime": "14:00",
@@ -302,6 +312,16 @@
       "eventId": "65833445-4B25-41AC-878B-DD3E87046C15"
     },
     {
+      "member": "maruyama",
+      "title": "DIANA文庫：ロゴデザイン納品予定",
+      "date": "2026-12-08",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "0irgiv2h30bcsatpvmgmtti4mf@google.com"
+    },
+    {
       "member": "nabe",
       "title": "【渡邉】COVER_mekPark-LP公開",
       "date": "2026-12-09",
@@ -310,6 +330,16 @@
       "allDay": true,
       "location": "",
       "eventId": "0g33c4fothlfft3t0ksv8qrovo@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミック：尺田さん ロゴデザイン<1>素材来る",
+      "date": "2026-12-09",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "1njb80h27je7pn92r9msq7slgs@google.com"
     },
     {
       "member": "hashimoto",
@@ -343,13 +373,13 @@
     },
     {
       "member": "maruyama",
-      "title": " 「Unnamed Memory」初回テストアップ",
+      "title": "めちゃコミック：尺田さん ロゴデザイン＜2＞素材来る",
       "date": "2026-12-10",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
       "location": "",
-      "eventId": "06qdv4ejkulqh1ksc98ledjl7s@google.com"
+      "eventId": "6ru3ftdpft19os8954ia2h4acd@google.com"
     },
     {
       "member": "maruyama",
@@ -380,6 +410,16 @@
       "allDay": true,
       "location": "",
       "eventId": "79t06ql66pnlsuhhp2hfekunr8@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミック：黒澤さん ロゴデザイン素材来る",
+      "date": "2026-12-14",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "70elkv1johsja6ar072cv0smmd@google.com"
     },
     {
       "member": "maruyama",
@@ -420,6 +460,16 @@
       "allDay": true,
       "location": "",
       "eventId": "5skm3usns56buir3atooug17gt@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "MGテストアップ",
+      "date": "2026-12-16",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "4psmsi6o121jdf3fiu2k8nhi0t@google.com"
     },
     {
       "member": "imai",
@@ -463,6 +513,16 @@
     },
     {
       "member": "hashimoto",
+      "title": "MG2号発売",
+      "date": "2026-12-18",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "52s44mkht7u20tdcv7blv1d1te@google.com"
+    },
+    {
+      "member": "hashimoto",
       "title": "死亡遊戯更新②",
       "date": "2026-12-18",
       "startTime": "終日",
@@ -480,6 +540,26 @@
       "allDay": true,
       "location": "",
       "eventId": "14565C7B-024F-43E6-BA38-A6B2C2F96582"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミック：黒澤さん ロゴ初稿",
+      "date": "2026-12-21",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "10vsp3voa9irf53m91okp148v5@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "コミックステスト",
+      "date": "2026-12-21",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "7h2tv5lfq76kdp9tl59r790h2e@google.com"
     },
     {
       "member": "imai",
@@ -512,6 +592,16 @@
       "eventId": "2qccchgt6e34fg8oeouvf4327q@google.com"
     },
     {
+      "member": "hashimoto",
+      "title": "コミックス発売",
+      "date": "2026-12-23",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2vk35assvslj59ivcmm0a5snb6@google.com"
+    },
+    {
       "member": "nabe",
       "title": "【渡邉】午後半休7/18（前期繰越3日＋15日）",
       "date": "2026-12-25",
@@ -520,6 +610,16 @@
       "allDay": true,
       "location": "",
       "eventId": "7c39ssnm7a5kl4l9pk0q304dlv@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミック：黒澤さん ロゴ納品",
+      "date": "2026-12-25",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "5h2k978436aiau1hj2vfl82pqj@google.com"
     },
     {
       "member": "nabe",
@@ -540,6 +640,16 @@
       "allDay": false,
       "location": "焼鳥 BABE\n〒158-0094, 東京都世田谷区, 玉川3丁目9-10 1F",
       "eventId": "53F2675E-1A22-4221-BA1F-08C7E3CC410C"
+    },
+    {
+      "member": "hashimoto",
+      "title": "ココハナ本誌テスト",
+      "date": "2026-12-28",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "0q3v2bfkv8tlid5m6vjhi1fnvm@google.com"
     },
     {
       "member": "imai",
@@ -622,6 +732,16 @@
       "eventId": "1fpdmkd17ptq21ru6tnidm799v@google.com"
     },
     {
+      "member": "inamine",
+      "title": " 【稲嶺】健康診断",
+      "date": "2027-01-08",
+      "startTime": "09:30",
+      "endTime": "10:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "29d00hhare8sadmuoi67vt5dpc@google.com"
+    },
+    {
       "member": "hashimoto",
       "title": "【橋本】午後半休 （11.5／40)",
       "date": "2027-01-28",
@@ -660,6 +780,16 @@
       "allDay": true,
       "location": "",
       "eventId": "6gde9sh762itm1464p1ro913i5@google.com"
+    },
+    {
+      "member": "inamine",
+      "title": " 【稲嶺】有給 13/19",
+      "date": "2027-02-22",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "1bukd7sencg7gk7dqvrbrl330f@google.com"
     },
     {
       "member": "imai",
