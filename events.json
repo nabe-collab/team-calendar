@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 09:23",
+  "updated": "2026-12-09 09:24",
   "events": [
     {
       "member": "nabe",
@@ -332,6 +332,16 @@
       "eventId": "0g33c4fothlfft3t0ksv8qrovo@google.com"
     },
     {
+      "member": "nabe",
+      "title": "【渡邉】MF文庫J「ニブンノ・イノチ」特設サイトMTG",
+      "date": "2026-12-09",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "https://meet.google.com/nux-egqs-adn",
+      "eventId": "1j3qm4uu4ch4mu5l2rk8fn9eha@google.com"
+    },
+    {
       "member": "maruyama",
       "title": "めちゃコミック：尺田さん ロゴデザイン<1>素材来る",
       "date": "2026-12-09",
@@ -352,14 +362,24 @@
       "eventId": "28g0h78s4vs3ksgonqsgqmtbid@google.com"
     },
     {
-      "member": "imai",
-      "title": "ラノベ展：ティザー公開",
-      "date": "2026-12-10",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
+      "member": "hashimoto",
+      "title": "【橋本】ニブンノイノチMTG",
+      "date": "2026-12-09",
+      "startTime": "14:00",
+      "endTime": "14:30",
+      "allDay": false,
       "location": "",
-      "eventId": "6816538D-5A9D-4958-B4D7-1CBA817BA146"
+      "eventId": "3aols2u9l0s6v0v95e5521mkgb@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "よう実公開",
+      "date": "2026-12-09",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "693e305clgso8n4ljmcpmcg2tg@google.com"
     },
     {
       "member": "imai",
@@ -470,6 +490,16 @@
       "allDay": true,
       "location": "",
       "eventId": "4psmsi6o121jdf3fiu2k8nhi0t@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "ラノベ展：ティザー公開",
+      "date": "2026-12-17",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6816538D-5A9D-4958-B4D7-1CBA817BA146"
     },
     {
       "member": "imai",
@@ -740,6 +770,36 @@
       "allDay": false,
       "location": "",
       "eventId": "29d00hhare8sadmuoi67vt5dpc@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "19:00〜集英社１編謝恩会：如水会館3階「松風の間」",
+      "date": "2027-01-25",
+      "startTime": "17:30",
+      "endTime": "21:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "5tnn3q20da3emc0rmi10shksd8@google.com"
+    },
+    {
+      "member": "moriya",
+      "title": "健康診断",
+      "date": "2027-01-26",
+      "startTime": "08:40",
+      "endTime": "09:40",
+      "allDay": false,
+      "location": "",
+      "eventId": "08EB0130-84EC-4C51-BB25-A91708294718"
+    },
+    {
+      "member": "nabe",
+      "title": "【渡邉】人間ドック",
+      "date": "2027-01-28",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "552rtegk558ci83q0mbfbrqi5c@google.com"
     },
     {
       "member": "hashimoto",
