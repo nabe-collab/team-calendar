@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 09:24",
+  "updated": "2026-12-10 09:23",
   "events": [
     {
       "member": "nabe",
@@ -392,6 +392,16 @@
       "eventId": "4EFAECA8-73DD-4AB1-BF5E-E6C559F31074"
     },
     {
+      "member": "moriya",
+      "title": "新規案件MTG",
+      "date": "2026-12-10",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "728C6DD5-0518-4ADF-A21C-489945A6B7B6"
+    },
+    {
       "member": "maruyama",
       "title": "めちゃコミック：尺田さん ロゴデザイン＜2＞素材来る",
       "date": "2026-12-10",
@@ -410,6 +420,16 @@
       "allDay": false,
       "location": "",
       "eventId": "6gki9vj2bepvds6hnefg1e8lq8@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "【今井】エーエスシー社会保険労務士法人今井エーエスシー社会保険労務士法人",
+      "date": "2026-12-11",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "661942FC-9325-4124-8686-14C676AE5069"
     },
     {
       "member": "maruyama",
@@ -770,6 +790,26 @@
       "allDay": false,
       "location": "",
       "eventId": "29d00hhare8sadmuoi67vt5dpc@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "本公開『ニブンノイノチ』",
+      "date": "2027-01-21",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6pdirvvdssus460j1lfjsq3325@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "【橋本】健康診断（午前）",
+      "date": "2027-01-22",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "新宿桜十字クリニック, 日本、〒160-0023 東京都新宿区西新宿７丁目１０−１ O-GUARD SHINJUKU 5F",
+      "eventId": "2vvrgr4it6oubf5cbuqjnd69sj@google.com"
     },
     {
       "member": "maruyama",
