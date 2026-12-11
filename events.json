@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 09:23",
+  "updated": "2026-12-11 09:24",
   "events": [
     {
       "member": "nabe",
@@ -313,6 +313,16 @@
     },
     {
       "member": "maruyama",
+      "title": "めちゃコミック：尺田さん ロゴデザイン<1>素材来る",
+      "date": "2026-12-08",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "1njb80h27je7pn92r9msq7slgs@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "DIANA文庫：ロゴデザイン納品予定",
       "date": "2026-12-08",
       "startTime": "終日",
@@ -340,16 +350,6 @@
       "allDay": false,
       "location": "https://meet.google.com/nux-egqs-adn",
       "eventId": "1j3qm4uu4ch4mu5l2rk8fn9eha@google.com"
-    },
-    {
-      "member": "maruyama",
-      "title": "めちゃコミック：尺田さん ロゴデザイン<1>素材来る",
-      "date": "2026-12-09",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "1njb80h27je7pn92r9msq7slgs@google.com"
     },
     {
       "member": "hashimoto",
@@ -483,8 +483,18 @@
     },
     {
       "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目：素材くる",
+      "date": "2026-12-16",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6dupp14kb0rokn9asv2vjqctde@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "めちゃコミック：ロゴデザイン2初稿デザイン",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
@@ -494,7 +504,7 @@
     {
       "member": "maruyama",
       "title": " めちゃコミック：ロゴデザイン1初稿デザイン",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
@@ -540,6 +550,16 @@
       "allDay": true,
       "location": "",
       "eventId": "4983BEF5-100F-4D08-82BB-44667DB0F9DA"
+    },
+    {
+      "member": "maruyama",
+      "title": "文スト25日更新：テストアップ",
+      "date": "2026-12-17",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "23okfrrr37f522ek815ls37hc9@google.com"
     },
     {
       "member": "maruyama",
@@ -593,6 +613,16 @@
     },
     {
       "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目：初稿出し",
+      "date": "2026-12-21",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "4ssp6578gc9v07392vi44soft9@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "めちゃコミック：黒澤さん ロゴ初稿",
       "date": "2026-12-21",
       "startTime": "終日",
@@ -613,13 +643,13 @@
     },
     {
       "member": "imai",
-      "title": "藤が丘13:30",
+      "title": "【今井】午前休み",
       "date": "2026-12-22",
-      "startTime": "10:00",
-      "endTime": "11:00",
-      "allDay": false,
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
       "location": "",
-      "eventId": "19F49EE2-F807-43B4-A314-E4DD90FE1135"
+      "eventId": "19435D87-C573-4CD3-975C-183CE10B4D37"
     },
     {
       "member": "maruyama",
@@ -630,6 +660,16 @@
       "allDay": true,
       "location": "",
       "eventId": "15806vpohfr67hilbe8r6rqv6s@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目：納品",
+      "date": "2026-12-23",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "7hnfql71nuldlm5taau0ileo6r@google.com"
     },
     {
       "member": "maruyama",
@@ -652,6 +692,16 @@
       "eventId": "2vk35assvslj59ivcmm0a5snb6@google.com"
     },
     {
+      "member": "imai",
+      "title": "ラノベ展：完パケ提出",
+      "date": "2026-12-24",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "F684D354-7B67-415D-9DAA-BC94B688919C"
+    },
+    {
       "member": "nabe",
       "title": "【渡邉】午後半休7/18（前期繰越3日＋15日）",
       "date": "2026-12-25",
@@ -660,6 +710,16 @@
       "allDay": true,
       "location": "",
       "eventId": "7c39ssnm7a5kl4l9pk0q304dlv@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "【今井】休み",
+      "date": "2026-12-25",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "BF4C2BF7-2753-491B-B0DA-CFFD233220EE"
     },
     {
       "member": "maruyama",
