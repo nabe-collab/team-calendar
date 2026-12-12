@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 09:24",
+  "updated": "2026-12-12 09:23",
   "events": [
     {
       "member": "nabe",
@@ -422,6 +422,26 @@
       "eventId": "6gki9vj2bepvds6hnefg1e8lq8@google.com"
     },
     {
+      "member": "hashimoto",
+      "title": "死亡遊戯更新①",
+      "date": "2026-12-10",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "79t06ql66pnlsuhhp2hfekunr8@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "内部MTG",
+      "date": "2026-12-11",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "5F27077B-2C34-4AA0-B3D2-8FAF4FE06FB1"
+    },
+    {
       "member": "imai",
       "title": "【今井】エーエスシー社会保険労務士法人今井エーエスシー社会保険労務士法人",
       "date": "2026-12-11",
@@ -442,14 +462,44 @@
       "eventId": "51v1a1kq91a8nhm6cnjqgbi52m@google.com"
     },
     {
-      "member": "hashimoto",
-      "title": "死亡遊戯更新①",
-      "date": "2026-12-11",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
+      "member": "nabe",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
       "location": "",
-      "eventId": "79t06ql66pnlsuhhp2hfekunr8@google.com"
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
+    },
+    {
+      "member": "imai",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
+    },
+    {
+      "member": "moriya",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
+    },
+    {
+      "member": "kondo",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
     },
     {
       "member": "maruyama",
@@ -470,6 +520,36 @@
       "allDay": true,
       "location": "",
       "eventId": "28sdf2n1ve5cltra4skpj99l75@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
+    },
+    {
+      "member": "inamine",
+      "title": " 定例打ち合わせ",
+      "date": "2026-12-14",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
     },
     {
       "member": "kondo",
@@ -572,6 +652,16 @@
       "eventId": "0kp90i1e3tb8bvhsmuiirapr0v@google.com"
     },
     {
+      "member": "moriya",
+      "title": "有給(11.5/28)",
+      "date": "2026-12-18",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "A93792E1-4DBD-44CC-A4E6-CA4948F916E5"
+    },
+    {
       "member": "maruyama",
       "title": "めちゃコミック ロゴ1納品",
       "date": "2026-12-18",
@@ -590,16 +680,6 @@
       "allDay": true,
       "location": "",
       "eventId": "52s44mkht7u20tdcv7blv1d1te@google.com"
-    },
-    {
-      "member": "hashimoto",
-      "title": "死亡遊戯更新②",
-      "date": "2026-12-18",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "72cq0615609kjgtul0rd97t5ol@google.com"
     },
     {
       "member": "kondo",
@@ -643,6 +723,16 @@
     },
     {
       "member": "imai",
+      "title": "ラノベ展0105更新分内部テストアップチェック",
+      "date": "2026-12-22",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "FA24893E-25B4-4F55-A351-AE873AB3DBA9"
+    },
+    {
+      "member": "imai",
       "title": "【今井】午前休み",
       "date": "2026-12-22",
       "startTime": "終日",
@@ -660,6 +750,16 @@
       "allDay": true,
       "location": "",
       "eventId": "15806vpohfr67hilbe8r6rqv6s@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "ラノベ展0105更新分：KADOKAWAテストアップチェック",
+      "date": "2026-12-23",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "E09D41F9-0369-4E44-95F5-FD4B8D5142CF"
     },
     {
       "member": "maruyama",
@@ -850,6 +950,16 @@
       "allDay": false,
       "location": "",
       "eventId": "29d00hhare8sadmuoi67vt5dpc@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "【今井】エーエスシー社会保険労務士法人：内田さん（ランチ会）",
+      "date": "2027-01-12",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "10D556B3-5D06-48D4-B584-FA1D6610D935"
     },
     {
       "member": "hashimoto",
