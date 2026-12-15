@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 09:23",
+  "updated": "2026-12-15 09:23",
   "events": [
     {
       "member": "nabe",
@@ -453,6 +453,16 @@
     },
     {
       "member": "maruyama",
+      "title": "MARIS文庫：ロゴ初稿デザイン",
+      "date": "2026-12-11",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "28sdf2n1ve5cltra4skpj99l75@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "MARIS文庫：ロゴ社内チェック",
       "date": "2026-12-11",
       "startTime": "終日",
@@ -503,26 +513,6 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミック：黒澤さん ロゴデザイン素材来る",
-      "date": "2026-12-14",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "70elkv1johsja6ar072cv0smmd@google.com"
-    },
-    {
-      "member": "maruyama",
-      "title": "MARIS文庫：ロゴ初稿デザイン",
-      "date": "2026-12-14",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "28sdf2n1ve5cltra4skpj99l75@google.com"
-    },
-    {
-      "member": "maruyama",
       "title": " 定例打ち合わせ",
       "date": "2026-12-14",
       "startTime": "11:30",
@@ -552,6 +542,16 @@
       "eventId": "4hralnsc9und7n58bmi7o0epps@google.com"
     },
     {
+      "member": "imai",
+      "title": "ME内部MTG",
+      "date": "2026-12-15",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "DF1F2387-783A-491D-B695-D1A081D0BF56"
+    },
+    {
       "member": "kondo",
       "title": "【近藤】人間ドック",
       "date": "2026-12-15",
@@ -563,7 +563,27 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミ 尺田さん3つ目：素材くる",
+      "title": "めちゃコミック：黒澤さん ロゴデザイン素材来る",
+      "date": "2026-12-15",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "70elkv1johsja6ar072cv0smmd@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "電撃文庫「ギルドの受付嬢ですが〜」：2月24日公開 見積もり出す",
+      "date": "2026-12-15",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "5m0e2ol0vrfmud5758gbma84hu@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目：素材くる（橋本さん担当）",
       "date": "2026-12-16",
       "startTime": "終日",
       "endTime": "終日",
@@ -573,7 +593,7 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミック：ロゴデザイン2初稿デザイン",
+      "title": "めちゃコミック：ロゴデザイン2初稿デザイン（近藤さん担当）",
       "date": "2026-12-16",
       "startTime": "終日",
       "endTime": "終日",
@@ -602,14 +622,14 @@
       "eventId": "4psmsi6o121jdf3fiu2k8nhi0t@google.com"
     },
     {
-      "member": "imai",
-      "title": "ラノベ展：ティザー公開",
+      "member": "nabe",
+      "title": "BEEPSサイト_初回テストアップ",
       "date": "2026-12-17",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
       "location": "",
-      "eventId": "6816538D-5A9D-4958-B4D7-1CBA817BA146"
+      "eventId": "4p76dfam92eqf2e63hejv4mtpj@google.com"
     },
     {
       "member": "imai",
@@ -663,6 +683,16 @@
     },
     {
       "member": "maruyama",
+      "title": "LUNA文庫（松浦さん）：ロゴ初稿提出",
+      "date": "2026-12-18",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "4eok2m4kipnb5a3bikdjv0fs2r@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "めちゃコミック ロゴ1納品",
       "date": "2026-12-18",
       "startTime": "終日",
@@ -693,7 +723,7 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミ 尺田さん3つ目：初稿出し",
+      "title": "めちゃコミ 尺田さん3つ目：初稿出し（橋本さん担当）",
       "date": "2026-12-21",
       "startTime": "終日",
       "endTime": "終日",
@@ -743,13 +773,23 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミック ロゴ2納品",
+      "title": "めちゃコミック ロゴ2納品（近藤さん担当）",
       "date": "2026-12-22",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
       "location": "",
       "eventId": "15806vpohfr67hilbe8r6rqv6s@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】テスト",
+      "date": "2026-12-22",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "7tpgt6agq3unku5ao7fg7hr8f4@google.com"
     },
     {
       "member": "imai",
@@ -763,7 +803,17 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミ 尺田さん3つ目：納品",
+      "title": " LUNA文庫（松浦さん）：納品予定",
+      "date": "2026-12-23",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2qr9tmo37ra11dc714g3roen3n@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目：納品（橋本さん担当）",
       "date": "2026-12-23",
       "startTime": "終日",
       "endTime": "終日",
@@ -830,6 +880,16 @@
       "allDay": true,
       "location": "",
       "eventId": "5h2k978436aiau1hj2vfl82pqj@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】初回公開",
+      "date": "2026-12-25",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "40j7efim9rgp8aifd4oqngo8pg@google.com"
     },
     {
       "member": "nabe",
@@ -923,6 +983,16 @@
     },
     {
       "member": "hashimoto",
+      "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】素材渡し",
+      "date": "2027-01-06",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2cbcdf5daa12h11sn9ag00jtns@google.com"
+    },
+    {
+      "member": "hashimoto",
       "title": "【橋本】有休15（10／40)",
       "date": "2027-01-07",
       "startTime": "終日",
@@ -958,12 +1028,32 @@
       "startTime": "12:00",
       "endTime": "13:00",
       "allDay": false,
-      "location": "",
+      "location": "東京都港区六本木1-4-5 アークヒルズサウスタワー4F",
       "eventId": "10D556B3-5D06-48D4-B584-FA1D6610D935"
     },
     {
       "member": "hashimoto",
-      "title": "本公開『ニブンノイノチ』",
+      "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】内部テスト",
+      "date": "2027-01-14",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2liouki9uu9frfjpg5lt4jrro3@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】初稿テスト出し",
+      "date": "2027-01-15",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "0eloidmq2bnp1d73kus1panrlt@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "本公開【ﾆﾌﾞﾝﾉｲﾉﾁ】",
       "date": "2027-01-21",
       "startTime": "終日",
       "endTime": "終日",
@@ -973,7 +1063,7 @@
     },
     {
       "member": "hashimoto",
-      "title": "【橋本】健康診断（午前）",
+      "title": "【橋本】人間ドッグ（午前）新宿",
       "date": "2027-01-22",
       "startTime": "終日",
       "endTime": "終日",
