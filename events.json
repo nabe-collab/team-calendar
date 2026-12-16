@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 09:23",
+  "updated": "2026-12-16 09:23",
   "events": [
     {
       "member": "nabe",
@@ -583,17 +583,7 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミ 尺田さん3つ目：素材くる（橋本さん担当）",
-      "date": "2026-12-16",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "6dupp14kb0rokn9asv2vjqctde@google.com"
-    },
-    {
-      "member": "maruyama",
-      "title": "めちゃコミック：ロゴデザイン2初稿デザイン（近藤さん担当）",
+      "title": "めちゃコミック『此れを恋だと許されたい』：初稿デザイン（近藤さん担当）",
       "date": "2026-12-16",
       "startTime": "終日",
       "endTime": "終日",
@@ -603,13 +593,23 @@
     },
     {
       "member": "maruyama",
-      "title": " めちゃコミック：ロゴデザイン1初稿デザイン",
+      "title": " めちゃコミック『堕ちたのは、わたしじゃない』：初稿デザイン",
       "date": "2026-12-16",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
       "location": "",
       "eventId": "5skm3usns56buir3atooug17gt@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目『マスクドマリッジ』：素材くる（橋本さん担当）",
+      "date": "2026-12-16",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6dupp14kb0rokn9asv2vjqctde@google.com"
     },
     {
       "member": "hashimoto",
@@ -683,6 +683,16 @@
     },
     {
       "member": "maruyama",
+      "title": "めちゃコミック『堕ちたのは、わたしじゃない』納品",
+      "date": "2026-12-18",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2pk3cbijhg5c1fsfc9edha5a6i@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "LUNA文庫（松浦さん）：ロゴ初稿提出",
       "date": "2026-12-18",
       "startTime": "終日",
@@ -690,16 +700,6 @@
       "allDay": true,
       "location": "",
       "eventId": "4eok2m4kipnb5a3bikdjv0fs2r@google.com"
-    },
-    {
-      "member": "maruyama",
-      "title": "めちゃコミック ロゴ1納品",
-      "date": "2026-12-18",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "2pk3cbijhg5c1fsfc9edha5a6i@google.com"
     },
     {
       "member": "hashimoto",
@@ -723,7 +723,7 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミ 尺田さん3つ目：初稿出し（橋本さん担当）",
+      "title": "めちゃコミ 尺田さん3つ目『マスクドマリッジ』：初稿出し（橋本さん担当）",
       "date": "2026-12-21",
       "startTime": "終日",
       "endTime": "終日",
@@ -773,7 +773,7 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミック ロゴ2納品（近藤さん担当）",
+      "title": "めちゃコミック『此れを恋だと許されたい』 納品（近藤さん担当）",
       "date": "2026-12-22",
       "startTime": "終日",
       "endTime": "終日",
