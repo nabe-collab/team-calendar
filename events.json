@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 09:23",
+  "updated": "2026-12-17 09:24",
   "events": [
     {
       "member": "nabe",
@@ -582,6 +582,16 @@
       "eventId": "5m0e2ol0vrfmud5758gbma84hu@google.com"
     },
     {
+      "member": "nabe",
+      "title": "【渡邉】COVER_鷹嶺ルイライブ当日",
+      "date": "2026-12-16",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "294b26q751o80n363imtjos13j@google.com"
+    },
+    {
       "member": "maruyama",
       "title": "めちゃコミック『此れを恋だと許されたい』：初稿デザイン（近藤さん担当）",
       "date": "2026-12-16",
@@ -670,6 +680,16 @@
       "allDay": true,
       "location": "",
       "eventId": "0kp90i1e3tb8bvhsmuiirapr0v@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "【14:00-】めちゃコミック黒澤さん：打ち合わせ",
+      "date": "2026-12-17",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "40ik26vrrogkpbt9a37asdt2a0@google.com"
     },
     {
       "member": "moriya",
