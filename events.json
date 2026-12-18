@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 09:24",
+  "updated": "2026-12-18 09:23",
   "events": [
     {
       "member": "nabe",
@@ -920,6 +920,16 @@
       "allDay": false,
       "location": "https://tabelog.com/tokyo/A1317/A131708/13220249/",
       "eventId": "5chkmdtb1r62jdkfrtjhe2sf73@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "Muse Endeavor inc.リニュアール公開",
+      "date": "2026-12-28",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "D3B83C67-9116-4280-B950-55C2B89263A4"
     },
     {
       "member": "imai",
