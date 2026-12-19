@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 09:23",
+  "updated": "2026-12-19 09:24",
   "events": [
     {
       "member": "nabe",
@@ -703,16 +703,6 @@
     },
     {
       "member": "maruyama",
-      "title": "めちゃコミック『堕ちたのは、わたしじゃない』納品",
-      "date": "2026-12-18",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "2pk3cbijhg5c1fsfc9edha5a6i@google.com"
-    },
-    {
-      "member": "maruyama",
       "title": "LUNA文庫（松浦さん）：ロゴ初稿提出",
       "date": "2026-12-18",
       "startTime": "終日",
@@ -732,14 +722,34 @@
       "eventId": "52s44mkht7u20tdcv7blv1d1te@google.com"
     },
     {
+      "member": "imai",
+      "title": "スタートライン連絡＆銀行確認",
+      "date": "2026-12-21",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "33D19468-7ECD-4E7B-B209-3C839D442D23"
+    },
+    {
       "member": "kondo",
-      "title": "【近藤】前半休（n/18）",
+      "title": "【近藤】前半休（9.5/18）",
       "date": "2026-12-21",
       "startTime": "終日",
       "endTime": "終日",
       "allDay": true,
       "location": "",
       "eventId": "14565C7B-024F-43E6-BA38-A6B2C2F96582"
+    },
+    {
+      "member": "maruyama",
+      "title": "めちゃコミック『堕ちたのは、わたしじゃない』納品",
+      "date": "2026-12-21",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2pk3cbijhg5c1fsfc9edha5a6i@google.com"
     },
     {
       "member": "maruyama",
@@ -752,16 +762,6 @@
       "eventId": "4ssp6578gc9v07392vi44soft9@google.com"
     },
     {
-      "member": "maruyama",
-      "title": "めちゃコミック：黒澤さん ロゴ初稿",
-      "date": "2026-12-21",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "10vsp3voa9irf53m91okp148v5@google.com"
-    },
-    {
       "member": "hashimoto",
       "title": "コミックステスト",
       "date": "2026-12-21",
@@ -770,6 +770,16 @@
       "allDay": true,
       "location": "",
       "eventId": "7h2tv5lfq76kdp9tl59r790h2e@google.com"
+    },
+    {
+      "member": "nabe",
+      "title": "【渡邉】COVER_Hakui Koyori 1st Live “Dream Spark”ライブ当日",
+      "date": "2026-12-22",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "3u7bhhftag629bq924rncs8ggk@google.com"
     },
     {
       "member": "imai",
@@ -793,6 +803,16 @@
     },
     {
       "member": "maruyama",
+      "title": "めちゃコミック：黒澤さん ロゴ初稿",
+      "date": "2026-12-22",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "10vsp3voa9irf53m91okp148v5@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "めちゃコミック『此れを恋だと許されたい』 納品（近藤さん担当）",
       "date": "2026-12-22",
       "startTime": "終日",
@@ -800,6 +820,16 @@
       "allDay": true,
       "location": "",
       "eventId": "15806vpohfr67hilbe8r6rqv6s@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "Hakui Koyori 1st Live “Dream Spark”視聴",
+      "date": "2026-12-22",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "4n6emnclvcc3hkklusvns45hgi@google.com"
     },
     {
       "member": "hashimoto",
