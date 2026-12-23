@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 09:23",
+  "updated": "2026-12-23 09:23",
   "events": [
     {
       "member": "nabe",
@@ -733,7 +733,7 @@
     },
     {
       "member": "kondo",
-      "title": "【近藤】前半休（9.5/18）",
+      "title": "【近藤】有休（10/18）",
       "date": "2026-12-21",
       "startTime": "終日",
       "endTime": "終日",
@@ -750,16 +750,6 @@
       "allDay": true,
       "location": "",
       "eventId": "2pk3cbijhg5c1fsfc9edha5a6i@google.com"
-    },
-    {
-      "member": "maruyama",
-      "title": "めちゃコミ 尺田さん3つ目『マスクドマリッジ』：初稿出し（橋本さん担当）",
-      "date": "2026-12-21",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "4ssp6578gc9v07392vi44soft9@google.com"
     },
     {
       "member": "hashimoto",
@@ -843,6 +833,16 @@
     },
     {
       "member": "maruyama",
+      "title": "めちゃコミ 尺田さん3つ目『マスクドマリッジ』：初稿出し（橋本さん担当）",
+      "date": "2026-12-22",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "4ssp6578gc9v07392vi44soft9@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": "めちゃコミック：黒澤さん ロゴ初稿",
       "date": "2026-12-22",
       "startTime": "終日",
@@ -923,6 +923,16 @@
     },
     {
       "member": "maruyama",
+      "title": "【丸山】後半休 12/20.5",
+      "date": "2026-12-23",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2qccchgt6e34fg8oeouvf4327q@google.com"
+    },
+    {
+      "member": "maruyama",
       "title": " LUNA文庫（松浦さん）：納品予定",
       "date": "2026-12-23",
       "startTime": "終日",
@@ -940,16 +950,6 @@
       "allDay": true,
       "location": "",
       "eventId": "7hnfql71nuldlm5taau0ileo6r@google.com"
-    },
-    {
-      "member": "maruyama",
-      "title": "【丸山】有休 12/20.5",
-      "date": "2026-12-23",
-      "startTime": "終日",
-      "endTime": "終日",
-      "allDay": true,
-      "location": "",
-      "eventId": "2qccchgt6e34fg8oeouvf4327q@google.com"
     },
     {
       "member": "hashimoto",
@@ -970,6 +970,16 @@
       "allDay": true,
       "location": "",
       "eventId": "F684D354-7B67-415D-9DAA-BC94B688919C"
+    },
+    {
+      "member": "moriya",
+      "title": "新規予定",
+      "date": "2026-12-24",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "80A4AFC4-8618-426B-BE86-0A2659B847E3"
     },
     {
       "member": "nabe",
@@ -1040,6 +1050,16 @@
       "allDay": false,
       "location": "焼鳥 BABE\n〒158-0094, 東京都世田谷区, 玉川3丁目9-10 1F",
       "eventId": "53F2675E-1A22-4221-BA1F-08C7E3CC410C"
+    },
+    {
+      "member": "maruyama",
+      "title": "LUNA文庫「私、殿下に飼育されてるんですか？」：初稿出し",
+      "date": "2026-12-28",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "2h38vg5480p1262chdpsve54u4@google.com"
     },
     {
       "member": "hashimoto",
@@ -1122,6 +1142,46 @@
       "eventId": "1id959tjrtgi71u7r3bdb3q4of@google.com"
     },
     {
+      "member": "nabe",
+      "title": "C&S Designさま_タレントFCサイト_キックオフMTG",
+      "date": "2027-01-06",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "15o22d1fp2p0tst7l999c1ap7i@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "LUNA文庫「私、殿下に飼育されてるんですか？」：納品",
+      "date": "2027-01-06",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "044d4ermnvme10q9hfgavp2q49@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "白銀ノエルライブサイトMTG",
+      "date": "2027-01-06",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "5edd1rs3rdk9i56icaa5n49b6m@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "C&S Designさま_タレントFCサイト_キックオフMTG",
+      "date": "2027-01-06",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "15o22d1fp2p0tst7l999c1ap7i@google.com"
+    },
+    {
       "member": "hashimoto",
       "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】素材渡し",
       "date": "2027-01-06",
@@ -1130,6 +1190,16 @@
       "allDay": true,
       "location": "",
       "eventId": "2cbcdf5daa12h11sn9ag00jtns@google.com"
+    },
+    {
+      "member": "inamine",
+      "title": "C&S Designさま_タレントFCサイト_キックオフMTG",
+      "date": "2027-01-06",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "15o22d1fp2p0tst7l999c1ap7i@google.com"
     },
     {
       "member": "hashimoto",
@@ -1310,6 +1380,16 @@
       "allDay": true,
       "location": "",
       "eventId": "AE458F51-D675-4468-A70A-27D89006DAF6"
+    },
+    {
+      "member": "kondo",
+      "title": "【近藤】有休（n/18）",
+      "date": "2027-03-29",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "7F38A962-2C99-4190-9844-7DF0D69C02C3"
     },
     {
       "member": "imai",
