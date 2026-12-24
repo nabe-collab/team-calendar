@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 09:23",
+  "updated": "2026-12-24 09:23",
   "events": [
     {
       "member": "nabe",
@@ -1013,6 +1013,16 @@
     },
     {
       "member": "hashimoto",
+      "title": "MG LINE画像先出し",
+      "date": "2026-12-25",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "3urg49o6ql9roi1qf826hpg6gg@google.com"
+    },
+    {
+      "member": "hashimoto",
       "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】初回公開",
       "date": "2026-12-25",
       "startTime": "終日",
@@ -1060,6 +1070,16 @@
       "allDay": true,
       "location": "",
       "eventId": "2h38vg5480p1262chdpsve54u4@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "MG合併号テスト",
+      "date": "2026-12-28",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "70c2ccuisb21b7d0kml0vk3u5u@google.com"
     },
     {
       "member": "hashimoto",
@@ -1210,6 +1230,16 @@
       "allDay": true,
       "location": "",
       "eventId": "0iivivum9hmnsuh3n8n603ird4@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "FLAMP消防点検：午前(今井",
+      "date": "2027-01-08",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6524D914-4879-4702-9A63-C6BB73398EF9"
     },
     {
       "member": "hashimoto",
