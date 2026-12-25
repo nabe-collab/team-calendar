@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 09:23",
+  "updated": "2026-12-25 09:23",
   "events": [
     {
       "member": "nabe",
@@ -973,7 +973,7 @@
     },
     {
       "member": "moriya",
-      "title": "新規予定",
+      "title": "オフィスユー　集クリ",
       "date": "2026-12-24",
       "startTime": "13:00",
       "endTime": "14:00",
@@ -1053,6 +1053,26 @@
     },
     {
       "member": "imai",
+      "title": "メクリメクル11時〜",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "24128D07-BFAC-432A-A68C-FF6B93CE0951"
+    },
+    {
+      "member": "imai",
+      "title": "今井さま　お打ち合わせ",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "752041m24kgicn9k1qjrfvmsa5@google.com"
+    },
+    {
+      "member": "imai",
       "title": "川谷さん藤川さん",
       "date": "2026-12-28",
       "startTime": "18:00",
@@ -1090,6 +1110,16 @@
       "allDay": true,
       "location": "",
       "eventId": "0q3v2bfkv8tlid5m6vjhi1fnvm@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "【第1期】業務委託説明会（アーカイブ配信）",
+      "date": "2026-12-29",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "allDay": false,
+      "location": "〒150-0002 東京都渋谷区渋谷2−15−1　渋谷クロスタワー32F",
+      "eventId": "4DBC54ED-1FBD-4317-8DDF-325CC0030FA3"
     },
     {
       "member": "imai",
@@ -1150,6 +1180,16 @@
       "allDay": true,
       "location": "",
       "eventId": "A0D8BD64-6969-4091-A069-322124610FAB"
+    },
+    {
+      "member": "maruyama",
+      "title": "出勤",
+      "date": "2027-01-05",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "5vsbim5ohu6sr8dc7h0at1a6f9@google.com"
     },
     {
       "member": "nabe",
@@ -1233,6 +1273,16 @@
     },
     {
       "member": "imai",
+      "title": "ラノベ展0118更新：本番公開",
+      "date": "2027-01-08",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6BCEE521-A4A1-4155-AB79-1760849E24A8"
+    },
+    {
+      "member": "imai",
       "title": "FLAMP消防点検：午前(今井",
       "date": "2027-01-08",
       "startTime": "終日",
@@ -1282,6 +1332,16 @@
       "eventId": "10D556B3-5D06-48D4-B584-FA1D6610D935"
     },
     {
+      "member": "imai",
+      "title": "ラノベ展0118更新：テストアップ",
+      "date": "2027-01-14",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "46E3A5BD-76A0-45B4-A858-E20B50AA8BF5"
+    },
+    {
       "member": "hashimoto",
       "title": "【ﾆﾌﾞﾝﾉｲﾉﾁ】内部テスト",
       "date": "2027-01-14",
@@ -1300,6 +1360,26 @@
       "allDay": true,
       "location": "",
       "eventId": "0eloidmq2bnp1d73kus1panrlt@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "ラノベ展0118更新：本番公開",
+      "date": "2027-01-18",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "E8BA5429-EDF5-411A-9CAA-39CECCAE8FC1"
+    },
+    {
+      "member": "hashimoto",
+      "title": "つぎラノ納品",
+      "date": "2027-01-18",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "13v4b3ra92kpl2989k1s2re0gg@google.com"
     },
     {
       "member": "hashimoto",
