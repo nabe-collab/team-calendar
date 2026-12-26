@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 09:23",
+  "updated": "2026-12-26 09:23",
   "events": [
     {
       "member": "nabe",
@@ -1112,6 +1112,16 @@
       "eventId": "0q3v2bfkv8tlid5m6vjhi1fnvm@google.com"
     },
     {
+      "member": "nabe",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
+    },
+    {
       "member": "imai",
       "title": "【第1期】業務委託説明会（アーカイブ配信）",
       "date": "2026-12-29",
@@ -1120,6 +1130,66 @@
       "allDay": false,
       "location": "〒150-0002 東京都渋谷区渋谷2−15−1　渋谷クロスタワー32F",
       "eventId": "4DBC54ED-1FBD-4317-8DDF-325CC0030FA3"
+    },
+    {
+      "member": "imai",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
+    },
+    {
+      "member": "moriya",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
+    },
+    {
+      "member": "kondo",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
+    },
+    {
+      "member": "maruyama",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
+    },
+    {
+      "member": "hashimoto",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
+    },
+    {
+      "member": "inamine",
+      "title": "C&S年末MTG",
+      "date": "2026-12-29",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "53j91i58pjke335k97gb8ec20f@google.com"
     },
     {
       "member": "imai",
