@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 09:23",
+  "updated": "2026-12-28 09:23",
   "events": [
     {
       "member": "nabe",
@@ -1053,16 +1053,6 @@
     },
     {
       "member": "imai",
-      "title": "メクリメクル11時〜",
-      "date": "2026-12-28",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "allDay": false,
-      "location": "",
-      "eventId": "24128D07-BFAC-432A-A68C-FF6B93CE0951"
-    },
-    {
-      "member": "imai",
       "title": "今井さま　お打ち合わせ",
       "date": "2026-12-28",
       "startTime": "11:00",
@@ -1070,6 +1060,16 @@
       "allDay": false,
       "location": "",
       "eventId": "752041m24kgicn9k1qjrfvmsa5@google.com"
+    },
+    {
+      "member": "imai",
+      "title": "メクリメクル11時〜",
+      "date": "2026-12-28",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "allDay": false,
+      "location": "",
+      "eventId": "24128D07-BFAC-432A-A68C-FF6B93CE0951"
     },
     {
       "member": "imai",
