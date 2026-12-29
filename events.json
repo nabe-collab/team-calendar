@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:23",
+  "updated": "2026-12-29 09:23",
   "events": [
     {
       "member": "nabe",
@@ -1262,6 +1262,16 @@
       "eventId": "5vsbim5ohu6sr8dc7h0at1a6f9@google.com"
     },
     {
+      "member": "hashimoto",
+      "title": "1/8ニブンテスト",
+      "date": "2027-01-05",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "08b058jvffehsdqqbt8o1l2rbl@google.com"
+    },
+    {
       "member": "nabe",
       "title": "【ON渡邉】COVER_ホロライブ『白銀ノエル』ライブ特設サイト_キックオフMTG",
       "date": "2027-01-06",
@@ -1280,6 +1290,16 @@
       "allDay": false,
       "location": "",
       "eventId": "15o22d1fp2p0tst7l999c1ap7i@google.com"
+    },
+    {
+      "member": "moriya",
+      "title": "有給(12.5/28)",
+      "date": "2027-01-06",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "6E42A889-1C02-4979-93F3-6762E3D3018D"
     },
     {
       "member": "maruyama",
