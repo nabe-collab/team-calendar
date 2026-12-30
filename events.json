@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 09:23",
+  "updated": "2026-12-30 09:24",
   "events": [
     {
       "member": "nabe",
@@ -1252,6 +1252,16 @@
       "eventId": "A0D8BD64-6969-4091-A069-322124610FAB"
     },
     {
+      "member": "kondo",
+      "title": "稼働",
+      "date": "2027-01-05",
+      "startTime": "終日",
+      "endTime": "終日",
+      "allDay": true,
+      "location": "",
+      "eventId": "40FBCC23-A422-4ED5-A644-53F90C64C2E3"
+    },
+    {
       "member": "maruyama",
       "title": "出勤",
       "date": "2027-01-05",
@@ -1490,6 +1500,16 @@
       "allDay": true,
       "location": "新宿桜十字クリニック, 日本、〒160-0023 東京都新宿区西新宿７丁目１０−１ O-GUARD SHINJUKU 5F",
       "eventId": "2vvrgr4it6oubf5cbuqjnd69sj@google.com"
+    },
+    {
+      "member": "kondo",
+      "title": "集英社一編謝恩会19時",
+      "date": "2027-01-25",
+      "startTime": "17:30",
+      "endTime": "21:30",
+      "allDay": false,
+      "location": "",
+      "eventId": "DA66D5D7-7AAA-4AF1-B90F-7C44C2604C77"
     },
     {
       "member": "maruyama",
